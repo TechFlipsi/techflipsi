@@ -5,7 +5,7 @@
 ## 🔌 Active project
 
 ### [FlipsiBridge](https://github.com/TechFlipsi/FlipsiBridge)
-**Remote Android device control for AI agents.** Self-hosted, MIT-licensed: voice, camera, screen, files, notifications and 40+ device actions behind an E2E-encrypted chat (Double Ratchet — the relay only ever sees ciphertext). The phone dials out to *your* server, so it works behind NAT — no port forwarding, no VPN, no third-party cloud.
+**Remote Android device control for AI agents.** Self-hosted, MIT-licensed: voice, camera, screen, files, notifications and 58 device actions behind an E2E-encrypted chat (Double Ratchet — the relay only ever sees ciphertext). The phone dials out to *your* server, so it works behind NAT — no port forwarding, no VPN, no third-party cloud.
 
 `Kotlin · Jetpack Compose` + `Python relay` · [![Release](https://img.shields.io/github/v/release/TechFlipsi/FlipsiBridge)](https://github.com/TechFlipsi/FlipsiBridge/releases) [![Build](https://img.shields.io/github/actions/workflow/status/TechFlipsi/FlipsiBridge/build.yml?branch=main)](https://github.com/TechFlipsi/FlipsiBridge/actions)
 
